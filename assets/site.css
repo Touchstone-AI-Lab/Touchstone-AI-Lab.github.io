@@ -87,6 +87,9 @@ img { display: block; max-width: 100%; }
 .mini dt { font-size: 24px; font-weight: 500; letter-spacing: -0.05em; color: #e1ebff; }
 .mini dd { margin: 0; font-size: 13px; color: var(--dim); }
 .links { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: auto; }
+.project .links { gap: 10px; }
+.project .links .btn { padding: 0 16px; }
+@media (max-width: 420px) { .project .links { gap: 8px; } .project .links .btn { padding: 0 12px; } }
 
 footer.site { margin-top: 80px; padding: 54px 0 38px; background: rgba(8, 15, 27, 0.79); font-size: 15px; }
 .foot-grid { display: grid; grid-template-columns: 1.6fr 1fr 1fr; gap: 40px; }
